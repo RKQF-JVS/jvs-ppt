@@ -81,3 +81,15 @@ npm run dev
 - 引入 `jvs-ppt-ui` 核心插件及 `jvs-ppt-ui/dist/lib/style.css` 样式。
 - 引入 `Element Plus` 用于示例页面顶部外部操作栏。
 
+
+
+
+### 技术交流与商务支持
+
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/2325cff6-1844-4278-a9be-167db0d99356" />
+
+
+
+如因人数限制无法加群时，可加运营同学拉入技术交流群
+
+<img width="266" height="362" alt="微信图片_20261109113305_84_98" src="https://github.com/user-attachments/assets/d78b00bc-9756-4493-bc61-fff40bf47008" />
