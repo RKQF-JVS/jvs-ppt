@@ -86,7 +86,7 @@ npm run dev
 
 ### 技术交流与商务支持
 
-<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/6150f679-9ad0-4cb5-b6ca-c6b3dd8c59cf" />
+<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/e855f735-866c-4860-9d0a-8a756f585458" />
 
 
 
