@@ -86,7 +86,8 @@ npm run dev
 
 ### 技术交流与商务支持
 
-<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/e855f735-866c-4860-9d0a-8a756f585458" />
+<img width="217" height="347" alt="微信图片_20261229090609_143_98" src="https://github.com/user-attachments/assets/1ce46ba8-46f3-4c2b-ba76-015255a7297b" />
+
 
 
 
